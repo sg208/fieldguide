@@ -1,6 +1,6 @@
 {
   "name": "fieldguide",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "private": true,
   "type": "module",
   "license": "MIT",
@@ -16,8 +16,8 @@
     "test:e2e": "playwright test",
     "lint": "eslint .",
     "type-check": "tsr generate && tsc --noEmit",
-    "format": "prettier --write .",
-    "format:check": "prettier --check .",
+    "format": "prettier --write . --ignore-path .gitignore --ignore-path .prettierignore --ignore-path .git/info/exclude",
+    "format:check": "prettier --check . --ignore-path .gitignore --ignore-path .prettierignore --ignore-path .git/info/exclude",
     "deploy": "pnpm build && wrangler deploy",
     "routes:generate": "tsr generate"
   },
